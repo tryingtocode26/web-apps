@@ -1,0 +1,47 @@
+/* app/assets/stylesheets/dice.css */
+
+body {
+  background-color: #0F3D3E; /* Dark teal/green background */
+  color: #FDFCDC; /* Off-white for text */
+  font-family: 'Times New Roman', Times, serif; /* Classic serif font */
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #FFD700; /* Gold color for heading */
+  font-size: 3em;
+  text-shadow: 3px 3px 5px #000; /* Shadow for depth */
+  margin-bottom: 30px;
+}
+
+p {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+img {
+  border: 5px solid #FFD700; /* Gold border for dice */
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.7);
+  margin: 10px;
+}
+
+a {
+  display: inline-block;
+  background-color: #CC0000; /* Red button background */
+  color: #FDFCDC; /* Off-white text */
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-top: 20px;
+  border: 2px solid #800000; /* Darker red border */
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.3s ease;
+}
+
+a:hover {
+  background-color: #990000; /* Darker red on hover */
+}
